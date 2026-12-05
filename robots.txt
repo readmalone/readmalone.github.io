@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://readmalone.github.io/name/sitemap.xml
