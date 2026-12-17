@@ -1,6 +1,6 @@
 {
   "updatedAt": "2026-12-16",
-  "note": "국가 간 전쟁(interstate)은 두 나라를 선으로, 내전(civil)은 그 나라에 전투 아이콘으로 표시합니다. status: active=교전 중, lull=간헐적 교전, ceasefire=불안한 휴전",
+  "note": "국가 간 전쟁(interstate)은 두 나라를 선으로, 내전(civil)은 그 나라에 전투 아이콘으로 표시합니다. status: active=교전 중, lull=간헐적 교전, ceasefire=불안한 휴전, armistice=정전(교전 없음, 평화협정 없음)",
   "countries": {
     "004": {
       "name": "아프가니스탄",
@@ -210,6 +210,20 @@
       "at": [
         47.5,
         15.5
+      ]
+    },
+    "408": {
+      "name": "북한",
+      "at": [
+        125.9,
+        39.2
+      ]
+    },
+    "410": {
+      "name": "대한민국",
+      "at": [
+        127.9,
+        36.5
       ]
     }
   },
@@ -500,6 +514,19 @@
       "status": "active",
       "summary": "반군·마약 조직 등 여러 무장단체와 정부의 60년 넘은 분쟁이에요.",
       "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "korea",
+      "type": "interstate",
+      "sides": [
+        "410",
+        "408"
+      ],
+      "name": "한국전쟁(정전 중)",
+      "since": 1950,
+      "status": "armistice",
+      "summary": "1950년 6월 25일 시작해 1953년 7월 27일 정전협정으로 총성은 멈췄지만, 평화협정은 맺지 않아 법적으로는 아직 전쟁이 끝나지 않은 상태예요.",
+      "source": "https://en.wikipedia.org/wiki/Korean_Armistice_Agreement"
     }
   ],
   "nuclear": {
