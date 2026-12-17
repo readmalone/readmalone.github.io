@@ -17,6 +17,8 @@
   const wars = data.wars;
   const inter = wars.filter((w) => w.type === "interstate");
   const civil = wars.filter((w) => w.type === "civil");
+  const nuke = data.nuclear || { states: [] };
+  const nukeOf = Object.fromEntries(nuke.states.map((n) => [n.id, n]));
 
   document.getElementById("count").textContent = wars.length;
   document.getElementById("updated").textContent = `${data.updatedAt.replace(/-/g, ".")} 업데이트`;
@@ -63,6 +65,7 @@
     .on("click", (e, d) => {
       const list = warsOf(d.id);
       if (list.length) showCard(list[0]);
+      else if (nukeOf[d.id]) showNuke(nukeOf[d.id]);
     });
 
   let base = { scale: 1, tx: 0, ty: 0 };
@@ -155,6 +158,16 @@
       g.append("text").attr("class", "ico").attr("text-anchor", "middle").attr("dominant-baseline", "central").text("💥");
       boxes.push({ x: p[0] - 13, y: p[1] - 13, w: 26, h: 26 });
     });
+    // 핵보유국: ☢️ 아이콘 (전쟁 표시와 겹치면 옆으로 비킴)
+    const warPts = [...inter.flatMap((w) => w.sides), ...civil.map((w) => w.country)].map((id) => P(id));
+    for (const n of nuke.states) {
+      let [x, y] = projection(n.at);
+      if (warPts.some((q) => Math.hypot(q[0] - x, q[1] - y) < 16)) x -= 20;
+      const g = gBooms.append("g").attr("class", "nuke").attr("transform", `translate(${x},${y})`).on("click", () => showNuke(n));
+      g.append("circle").attr("r", 10);
+      g.append("text").attr("text-anchor", "middle").attr("dominant-baseline", "central").text("☢️");
+      boxes.push({ x: x - 11, y: y - 11, w: 22, h: 22 });
+    }
     for (const w of inter) for (const id of w.sides) { const p = P(id); boxes.push({ x: p[0] - 5, y: p[1] - 5, w: 10, h: 10 }); }
 
     // 3) 나라 이름 (전쟁 중인 나라만). 겹치면 자리를 바꾸고, 자리가 없으면 숨김
@@ -231,6 +244,22 @@
     card.hidden = false;
     card.querySelector(".x").onclick = () => (card.hidden = true);
   }
+  function showNuke(n) {
+    const rank = nuke.states.slice().sort((a, b) => b.warheads - a.warheads).findIndex((s) => s.id === n.id) + 1;
+    const atWar = warsOf(n.id);
+    card.innerHTML = `
+      <button class="x" aria-label="닫기">✕</button>
+      <h2>☢️ ${n.name} · 핵보유국</h2>
+      <div class="meta">
+        <span class="chip nuke">핵탄두 약 ${n.warheads.toLocaleString("ko-KR")}개</span>
+        <span class="chip gray">세계 ${rank}위</span>
+        ${atWar.length ? `<span class="chip">⚔️ 전쟁 중</span>` : ""}
+      </div>
+      <p>${n.note ? n.note + ". " : ""}스톡홀름국제평화연구소(SIPRI)가 ${nuke.asOf.slice(0, 4)}년 ${parseInt(nuke.asOf.slice(5))}월 기준으로 추정한 숫자예요.${atWar.length ? ` 지금 ${atWar.map((w) => w.name).join(", ")}에 관련돼 있어요.` : ""}</p>
+      <a href="${nuke.source}" target="_blank" rel="noopener">출처: sipri.org ↗</a>`;
+    card.hidden = false;
+    card.querySelector(".x").onclick = () => (card.hidden = true);
+  }
   svg.on("click.card", (e) => {
     if (e.target === svg.node() || e.target.tagName === "rect" && !e.target.closest(".badge,.label")) card.hidden = true;
   });
@@ -245,11 +274,22 @@
       .sort((a, b) => (isCalm(a) - isCalm(b)) || a.since - b.since)
       .map((w) => `<button class="item" data-id="${w.id}"><span class="em">${w.type === "interstate" ? "⚔️" : "💥"}</span><span class="t">${w.name}<small>${(STATUS[w.status] || STATUS.active).text} · ${yearsText(w.since)}</small></span></button>`)
       .join("");
-  listEl.innerHTML = sec("나라 vs 나라", inter) + sec("내전", civil) +
+  const nukeSec = nuke.states.length
+    ? `<h3>핵보유국 (${nuke.states.length})</h3>` +
+      nuke.states.map((n) => `<button class="item" data-nuke="${n.id}"><span class="em">☢️</span><span class="t">${n.name}<small>핵탄두 약 ${n.warheads.toLocaleString("ko-KR")}개</small></span></button>`).join("")
+    : "";
+  listEl.innerHTML = sec("나라 vs 나라", inter) + sec("내전", civil) + nukeSec +
     `<p class="credit">뉴스·공개 자료를 바탕으로 정리했어요. 실제 상황과 다를 수 있어요.<br>지도: Natural Earth / world-atlas</p>`;
   listEl.addEventListener("click", (e) => {
     const b = e.target.closest(".item");
     if (!b) return;
+    if (b.dataset.nuke) {
+      const n = nukeOf[b.dataset.nuke];
+      focusPoint(n.at);
+      showNuke(n);
+      if (W < 640) panel.hidden = true;
+      return;
+    }
     const w = wars.find((x) => x.id === b.dataset.id);
     focusWar(w);
     showCard(w);
@@ -281,6 +321,10 @@
     const k = Math.max(1, Math.min(9, (Math.min(W, H) * 0.3) / span));
     const t = d3.zoomIdentity.translate(W / 2 - cx * k, H * 0.42 - cy * k).scale(k);
     svg.transition().duration(700).call(zoom.transform, t);
+  }
+  function focusPoint(lonlat) {
+    const p = baseXY(lonlat), k = 3;
+    svg.transition().duration(700).call(zoom.transform, d3.zoomIdentity.translate(W / 2 - p[0] * k, H * 0.42 - p[1] * k).scale(k));
   }
   function initialTransform() {
     if (W >= 900) return d3.zoomIdentity;
