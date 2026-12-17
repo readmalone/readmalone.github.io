@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>전세계 전시상황 뷰어</title>
+  <meta name="description" content="지금 지구에서 어느 나라가 전쟁 중인지 한눈에 보는 세계지도. 국가 간 전쟁과 내전을 귀여운 지도로 보여드려요." />
+  <meta property="og:title" content="전세계 전시상황 뷰어" />
+  <meta property="og:description" content="지금 어느 나라가 서로 싸우고 있을까? 한눈에 보는 세계 전쟁 지도" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚔️</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="top">
+    <h1><span class="logo">⚔️</span> 전세계 전시상황 뷰어</h1>
+    <p class="sub">지금 지구에서 <b id="count">-</b>개의 전쟁이 벌어지고 있어요 · <span id="updated"></span></p>
+  </header>
+
+  <main id="stage">
+    <svg id="map" role="img" aria-label="전쟁 중인 나라를 표시한 세계지도"></svg>
+
+    <div class="legend">
+      <div><i class="lg-line"></i>나라 vs 나라</div>
+      <div><i class="lg-line cease"></i>휴전·소강</div>
+      <div><span class="lg-ico">💥</span>내전</div>
+    </div>
+
+    <div class="zoom">
+      <button id="zin" aria-label="확대">＋</button>
+      <button id="zout" aria-label="축소">－</button>
+      <button id="zreset" aria-label="처음으로">⟲</button>
+    </div>
+
+    <button id="listBtn" class="list-btn">📋 전쟁 목록</button>
+
+    <aside id="panel" class="panel" hidden>
+      <div class="panel-head"><b>전쟁 목록</b><button class="x" id="panelClose" aria-label="닫기">✕</button></div>
+      <div id="list"></div>
+    </aside>
+
+    <div id="card" class="card" hidden></div>
+  </main>
+
+  <footer class="foot">
+    뉴스·공개 자료를 바탕으로 정리했어요. 실제 상황과 다를 수 있어요. ·
+    지도: Natural Earth / world-atlas
+  </footer>
+
+  <script src="vendor/d3.min.js"></script>
+  <script src="vendor/topojson-client.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

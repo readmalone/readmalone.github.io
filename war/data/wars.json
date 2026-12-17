@@ -1,0 +1,505 @@
+{
+  "updatedAt": "2026-12-16",
+  "note": "국가 간 전쟁(interstate)은 두 나라를 선으로, 내전(civil)은 그 나라에 전투 아이콘으로 표시합니다. status: active=교전 중, lull=간헐적 교전, ceasefire=불안한 휴전",
+  "countries": {
+    "004": {
+      "name": "아프가니스탄",
+      "at": [
+        66,
+        34
+      ]
+    },
+    "104": {
+      "name": "미얀마",
+      "at": [
+        96,
+        21
+      ]
+    },
+    "116": {
+      "name": "캄보디아",
+      "at": [
+        104.9,
+        12.6
+      ]
+    },
+    "140": {
+      "name": "중앙아프리카공화국",
+      "at": [
+        20.9,
+        6.6
+      ]
+    },
+    "170": {
+      "name": "콜롬비아",
+      "at": [
+        -73.5,
+        4.5
+      ]
+    },
+    "180": {
+      "name": "콩고민주공화국",
+      "at": [
+        23.5,
+        -2.5
+      ]
+    },
+    "231": {
+      "name": "에티오피아",
+      "at": [
+        39.5,
+        8.6
+      ]
+    },
+    "232": {
+      "name": "에리트레아",
+      "at": [
+        38.8,
+        15.4
+      ]
+    },
+    "275": {
+      "name": "팔레스타인",
+      "at": [
+        34.35,
+        31.45
+      ]
+    },
+    "332": {
+      "name": "아이티",
+      "at": [
+        -72.5,
+        19
+      ]
+    },
+    "364": {
+      "name": "이란",
+      "at": [
+        53.5,
+        32.5
+      ]
+    },
+    "376": {
+      "name": "이스라엘",
+      "at": [
+        35.0,
+        30.7
+      ]
+    },
+    "422": {
+      "name": "레바논",
+      "at": [
+        35.9,
+        34.0
+      ]
+    },
+    "466": {
+      "name": "말리",
+      "at": [
+        -2.5,
+        17
+      ]
+    },
+    "484": {
+      "name": "멕시코",
+      "at": [
+        -102,
+        23.5
+      ]
+    },
+    "508": {
+      "name": "모잠비크",
+      "at": [
+        39.5,
+        -12.5
+      ]
+    },
+    "562": {
+      "name": "니제르",
+      "at": [
+        9,
+        17
+      ]
+    },
+    "566": {
+      "name": "나이지리아",
+      "at": [
+        8,
+        10
+      ]
+    },
+    "586": {
+      "name": "파키스탄",
+      "at": [
+        69.5,
+        29.5
+      ]
+    },
+    "643": {
+      "name": "러시아",
+      "at": [
+        38,
+        55.7
+      ]
+    },
+    "646": {
+      "name": "르완다",
+      "at": [
+        29.9,
+        -2
+      ]
+    },
+    "706": {
+      "name": "소말리아",
+      "at": [
+        45.5,
+        5
+      ]
+    },
+    "728": {
+      "name": "남수단",
+      "at": [
+        30.5,
+        7
+      ]
+    },
+    "729": {
+      "name": "수단",
+      "at": [
+        30,
+        15
+      ]
+    },
+    "760": {
+      "name": "시리아",
+      "at": [
+        38.5,
+        35
+      ]
+    },
+    "764": {
+      "name": "태국",
+      "at": [
+        101,
+        15.5
+      ]
+    },
+    "804": {
+      "name": "우크라이나",
+      "at": [
+        31.5,
+        49
+      ]
+    },
+    "840": {
+      "name": "미국",
+      "at": [
+        -98,
+        39
+      ]
+    },
+    "854": {
+      "name": "부르키나파소",
+      "at": [
+        -1.6,
+        12.3
+      ]
+    },
+    "887": {
+      "name": "예멘",
+      "at": [
+        47.5,
+        15.5
+      ]
+    }
+  },
+  "wars": [
+    {
+      "id": "russia-ukraine",
+      "type": "interstate",
+      "sides": [
+        "643",
+        "804"
+      ],
+      "name": "러시아-우크라이나 전쟁",
+      "since": 2022,
+      "status": "active",
+      "summary": "2022년 2월 러시아의 전면 침공으로 시작(크림반도 병합은 2014년). 미국 중재로 12월 말~1월 초 성탄·새해 휴전이 합의됐지만 전쟁 자체는 계속되고 있어요.",
+      "source": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+    },
+    {
+      "id": "usa-iran",
+      "type": "interstate",
+      "sides": [
+        "840",
+        "364"
+      ],
+      "name": "미국-이란 전쟁",
+      "since": 2026,
+      "status": "lull",
+      "summary": "2026년 2월 28일 미국·이스라엘의 이란 공습으로 시작. 6월 합의가 무너진 뒤 '얼어붙은 전쟁' 상태로, 미국의 항구 봉쇄와 호르무즈 해협 공격이 이어지고 있어요.",
+      "source": "https://www.aljazeera.com/news/2026/11/18/can-the-us-and-iran-sustain-a-frozen"
+    },
+    {
+      "id": "israel-iran",
+      "type": "interstate",
+      "sides": [
+        "376",
+        "364"
+      ],
+      "name": "이스라엘-이란 전쟁",
+      "since": 2026,
+      "status": "lull",
+      "summary": "2026년 2월 미국과 함께 이란을 공습하며 전면전으로 번졌어요. 지금은 대규모 공습은 멈췄지만 긴장이 계속되는 소강 상태예요.",
+      "source": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran"
+    },
+    {
+      "id": "israel-lebanon",
+      "type": "interstate",
+      "sides": [
+        "376",
+        "422"
+      ],
+      "name": "이스라엘-레바논(헤즈볼라) 전쟁",
+      "since": 2023,
+      "status": "lull",
+      "summary": "2023년 10월부터 이어진 이스라엘과 헤즈볼라의 충돌이 2026년 다시 전쟁으로 커졌어요. 합의 틀은 마련됐지만 공습이 계속되고 있어요.",
+      "source": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+    },
+    {
+      "id": "israel-gaza",
+      "type": "interstate",
+      "sides": [
+        "376",
+        "275"
+      ],
+      "name": "이스라엘-하마스 전쟁(가자)",
+      "since": 2023,
+      "status": "ceasefire",
+      "summary": "2023년 10월 7일 시작. 2025년 10월부터 휴전 중이지만 산발적 공격이 이어지는 불안한 휴전이에요.",
+      "source": "https://english.aawsat.com/features/5260825-gaza-marks-6-months-ceasefire-may-offer-lessons-iran-war"
+    },
+    {
+      "id": "afghanistan-pakistan",
+      "type": "interstate",
+      "sides": [
+        "586",
+        "004"
+      ],
+      "name": "아프가니스탄-파키스탄 전쟁",
+      "since": 2026,
+      "status": "active",
+      "summary": "2026년 2월 말 파키스탄이 탈레반 정부와 '공개 전쟁'을 선언. 12월에도 국경 교전과 공습이 오가고 있어요.",
+      "source": "https://daryo.uz/en/2026/12/09/afghanistan-strikes-pakistani-intelligence-linked-site-in-balochistan-leaving-casualties/"
+    },
+    {
+      "id": "ethiopia-eritrea",
+      "type": "interstate",
+      "sides": [
+        "231",
+        "232"
+      ],
+      "name": "에티오피아-에리트레아 전쟁",
+      "since": 2026,
+      "status": "active",
+      "summary": "2026년 9월 티그라이 전투가 재발했고, 10월 에리트레아군이 에티오피아 북부로 들어오면서 두 나라가 서로 전쟁을 시작했다고 비난하고 있어요.",
+      "source": "https://www.aljazeera.com/news/2026/10/9/ethiopia-and-eritrea-accuse-one-another-of-launching-war"
+    },
+    {
+      "id": "drc-rwanda",
+      "type": "interstate",
+      "sides": [
+        "180",
+        "646"
+      ],
+      "name": "콩고-르완다 분쟁(M23)",
+      "since": 2022,
+      "status": "active",
+      "summary": "르완다가 지원하는 반군 M23이 콩고 동부에서 공세를 이어가고 있어요. 평화협정이 있었지만 12월에도 새 전투가 보고됐어요.",
+      "source": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians"
+    },
+    {
+      "id": "thailand-cambodia",
+      "type": "interstate",
+      "sides": [
+        "764",
+        "116"
+      ],
+      "name": "태국-캄보디아 국경 분쟁",
+      "since": 2025,
+      "status": "ceasefire",
+      "summary": "2025년 국경 사원 지역에서 교전이 벌어진 뒤 휴전했지만, 2026년에도 휴전 위반과 국경 충돌이 반복되고 있어요.",
+      "source": "https://www.aljazeera.com/news/2026/1/6/thai-army-says-cambodia-claims-new-border-strike-was-accident-amid-truce"
+    },
+    {
+      "id": "sudan",
+      "type": "civil",
+      "country": "729",
+      "name": "수단 내전",
+      "since": 2023,
+      "status": "active",
+      "summary": "정부군(SAF)과 신속지원군(RSF)의 내전. 세계 최악의 인도주의 위기로 꼽히며, 지금은 코르도판 지역 전투가 치열해요.",
+      "source": "https://aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+    },
+    {
+      "id": "myanmar",
+      "type": "civil",
+      "country": "104",
+      "name": "미얀마 내전",
+      "since": 2021,
+      "status": "active",
+      "summary": "2021년 군부 쿠데타 이후 군부와 민주 진영·소수민족 무장단체 사이의 내전이 계속되고 있어요.",
+      "source": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+      "id": "yemen",
+      "type": "civil",
+      "country": "887",
+      "name": "예멘 내전",
+      "since": 2014,
+      "status": "active",
+      "summary": "후티 반군과 정부 측의 내전. 2026년 후티가 아덴 방향으로 진격하며 다시 격화됐어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "ethiopia",
+      "type": "civil",
+      "country": "231",
+      "name": "에티오피아 내전(티그라이·암하라)",
+      "since": 2023,
+      "status": "active",
+      "summary": "암하라 지역 파노 민병대와의 전투에 이어 2026년 티그라이 전쟁이 재발했어요. 정부군이 10월 메켈레를 다시 장악했어요.",
+      "source": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026"
+    },
+    {
+      "id": "drc",
+      "type": "civil",
+      "country": "180",
+      "name": "콩고 동부 내전",
+      "since": 2022,
+      "status": "active",
+      "summary": "M23(AFC)과 ADF 등 여러 무장단체와 정부군의 전투가 계속되고 있어요.",
+      "source": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"
+    },
+    {
+      "id": "south-sudan",
+      "type": "civil",
+      "country": "728",
+      "name": "남수단 내전",
+      "since": 2025,
+      "status": "active",
+      "summary": "2018년 평화협정이 흔들리며 정부군과 반대파의 무력 충돌이 다시 커졌어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "somalia",
+      "type": "civil",
+      "country": "706",
+      "name": "소말리아 내전(알샤바브)",
+      "since": 2006,
+      "status": "active",
+      "summary": "이슬람 무장단체 알샤바브와 정부군·아프리카연합군의 전투가 계속되고 있어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "mali",
+      "type": "civil",
+      "country": "466",
+      "name": "말리 내전",
+      "since": 2012,
+      "status": "active",
+      "summary": "알카에다·IS 계열 무장단체와 군사정부의 전쟁. 사헬 지역 분쟁의 중심이에요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "burkina-faso",
+      "type": "civil",
+      "country": "854",
+      "name": "부르키나파소 내전",
+      "since": 2015,
+      "status": "active",
+      "summary": "이슬람 무장단체의 공격으로 국토의 상당 부분이 정부 통제 밖에 있어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "niger",
+      "type": "civil",
+      "country": "562",
+      "name": "니제르 무장 반란",
+      "since": 2015,
+      "status": "active",
+      "summary": "사헬 지역 지하드 무장단체의 공격이 계속되고 있어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "nigeria",
+      "type": "civil",
+      "country": "566",
+      "name": "나이지리아 무장 분쟁",
+      "since": 2009,
+      "status": "active",
+      "summary": "보코하람 등 무장단체와 무장 강도단, 지역 간 충돌이 겹쳐 있어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "mozambique",
+      "type": "civil",
+      "country": "508",
+      "name": "모잠비크 카보델가두 반란",
+      "since": 2017,
+      "status": "active",
+      "summary": "북부 카보델가두주에서 IS 계열 무장단체의 공격이 다시 늘고 있어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "car",
+      "type": "civil",
+      "country": "140",
+      "name": "중앙아프리카공화국 내전",
+      "since": 2012,
+      "status": "lull",
+      "summary": "일부 무장단체가 무장해제했지만 작은 단체들의 공격이 이어지고 있어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "syria",
+      "type": "civil",
+      "country": "760",
+      "name": "시리아 분쟁",
+      "since": 2011,
+      "status": "lull",
+      "summary": "2024년 아사드 정권 붕괴 뒤에도 북동부·남부를 둘러싼 충돌이 남아 있어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "haiti",
+      "type": "civil",
+      "country": "332",
+      "name": "아이티 갱단 전쟁",
+      "since": 2021,
+      "status": "active",
+      "summary": "무장 갱단이 수도 대부분을 장악했고, 정부·국제 경찰과의 전투가 계속되고 있어요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    },
+    {
+      "id": "mexico",
+      "type": "civil",
+      "country": "484",
+      "name": "멕시코 마약 전쟁",
+      "since": 2006,
+      "status": "active",
+      "summary": "마약 카르텔과 정부, 카르텔끼리의 전쟁으로 해마다 수만 명이 숨져요.",
+      "source": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+    },
+    {
+      "id": "colombia",
+      "type": "civil",
+      "country": "170",
+      "name": "콜롬비아 무장 분쟁",
+      "since": 1964,
+      "status": "active",
+      "summary": "반군·마약 조직 등 여러 무장단체와 정부의 60년 넘은 분쟁이에요.",
+      "source": "https://conflicttoday.com/current-conflicts"
+    }
+  ]
+}
