@@ -501,5 +501,93 @@
       "summary": "반군·마약 조직 등 여러 무장단체와 정부의 60년 넘은 분쟁이에요.",
       "source": "https://conflicttoday.com/current-conflicts"
     }
-  ]
+  ],
+  "nuclear": {
+    "source": "https://www.sipri.org/media/press-release/2026/increasing-focus-nuclear-weapons-amid-heightened-escalation-risks-new-sipri-yearbook-out-now",
+    "asOf": "2026-01",
+    "states": [
+      {
+        "id": "643",
+        "name": "러시아",
+        "warheads": 5580,
+        "at": [
+          100,
+          63
+        ]
+      },
+      {
+        "id": "840",
+        "name": "미국",
+        "warheads": 5044,
+        "at": [
+          -108,
+          44
+        ]
+      },
+      {
+        "id": "156",
+        "name": "중국",
+        "warheads": 620,
+        "at": [
+          96,
+          36
+        ]
+      },
+      {
+        "id": "250",
+        "name": "프랑스",
+        "warheads": 290,
+        "at": [
+          2.4,
+          46.6
+        ]
+      },
+      {
+        "id": "826",
+        "name": "영국",
+        "warheads": 225,
+        "at": [
+          -2,
+          53.5
+        ]
+      },
+      {
+        "id": "356",
+        "name": "인도",
+        "warheads": 172,
+        "at": [
+          78.5,
+          22
+        ]
+      },
+      {
+        "id": "586",
+        "name": "파키스탄",
+        "warheads": 170,
+        "at": [
+          66.5,
+          27
+        ]
+      },
+      {
+        "id": "376",
+        "name": "이스라엘",
+        "warheads": 90,
+        "at": [
+          35,
+          30.7
+        ],
+        "note": "공식 인정은 하지 않아요"
+      },
+      {
+        "id": "408",
+        "name": "북한",
+        "warheads": 60,
+        "at": [
+          127,
+          40.2
+        ]
+      }
+    ]
+  }
 }

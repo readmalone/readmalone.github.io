@@ -17,6 +17,8 @@
   - `since`: 시작 연도, `status`: `active`(교전 중) / `lull`(간헐적 교전) / `ceasefire`(불안한 휴전)
   - `name`, `summary`(1~2문장, 해요체), `source`(근거 기사 URL)
 
+- `nuclear`: 핵보유국 `{ source, asOf, states: [{ id, name, warheads, at, note? }] }` (SIPRI 연감 기준, 매년 6월쯤 새 연감이 나오면 숫자 갱신)
+
 ## 업데이트 규칙
 
 1. 뉴스로 각 전쟁의 현재 상태를 확인하고 `status`, `summary`, `source`를 고친다.
