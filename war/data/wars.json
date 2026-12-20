@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-20",
   "note": "국가 간 전쟁(interstate)은 두 나라를 선으로, 내전(civil)은 그 나라에 전투 아이콘으로 표시합니다. status: active=교전 중, lull=간헐적 교전, ceasefire=불안한 휴전",
   "countries": {
     "004": {
@@ -263,8 +263,8 @@
       "name": "이스라엘-레바논(헤즈볼라) 전쟁",
       "since": 2023,
       "status": "lull",
-      "summary": "2023년 10월부터 이어진 이스라엘과 헤즈볼라의 충돌이 2026년 다시 전쟁으로 커졌어요. 합의 틀은 마련됐지만 공습이 계속되고 있어요.",
-      "source": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+      "summary": "2023년 10월부터 이어진 이스라엘과 헤즈볼라의 충돌이 2026년 다시 전쟁으로 커졌어요. 12월 아이젠코트 새 정부 출범 뒤에도 레바논 공습이 이어지고 있어요.",
+      "source": "https://aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
     },
     {
       "id": "israel-gaza",
@@ -276,8 +276,8 @@
       "name": "이스라엘-하마스 전쟁(가자)",
       "since": 2023,
       "status": "ceasefire",
-      "summary": "2023년 10월 7일 시작. 2025년 10월부터 휴전 중이지만 산발적 공격이 이어지는 불안한 휴전이에요.",
-      "source": "https://english.aawsat.com/features/5260825-gaza-marks-6-months-ceasefire-may-offer-lessons-iran-war"
+      "summary": "2023년 10월 7일 시작. 2025년 10월부터 휴전 중이지만 이스라엘군의 공격으로 사상자가 계속 나오는 불안한 휴전이에요.",
+      "source": "https://aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
     },
     {
       "id": "afghanistan-pakistan",
@@ -348,8 +348,8 @@
       "name": "미얀마 내전",
       "since": 2021,
       "status": "active",
-      "summary": "2021년 군부 쿠데타 이후 군부와 민주 진영·소수민족 무장단체 사이의 내전이 계속되고 있어요.",
-      "source": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+      "summary": "2021년 군부 쿠데타 이후 군부와 민주 진영·소수민족 무장단체의 내전이 계속되고 있어요. 최근엔 군부가 공습과 반격으로 일부 지역을 되찾고 있어요.",
+      "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/16/kanpetlet-town-fully-recaptured-by-myanmar-military-forces"
     },
     {
       "id": "yemen",
@@ -358,8 +358,8 @@
       "name": "예멘 내전",
       "since": 2014,
       "status": "active",
-      "summary": "후티 반군과 정부 측의 내전. 2026년 후티가 아덴 방향으로 진격하며 다시 격화됐어요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "후티 반군과 정부 측의 내전. 2026년 다시 전면전으로 번졌고, 12월엔 후티의 리야드 공격 뒤 사우디 주도 연합군도 공격에 다시 나섰어요.",
+      "source": "https://aljazeera.com/news/2026/12/17/yemeni-forces-houthis-clash-in-taiz-missiles-downed-over-saudi-arabia"
     },
     {
       "id": "ethiopia",
@@ -369,7 +369,7 @@
       "since": 2023,
       "status": "active",
       "summary": "암하라 지역 파노 민병대와의 전투에 이어 2026년 티그라이 전쟁이 재발했어요. 정부군이 10월 메켈레를 다시 장악했어요.",
-      "source": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026"
+      "source": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-15-2026"
     },
     {
       "id": "drc",
