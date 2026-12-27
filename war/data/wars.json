@@ -1,14 +1,7 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-28",
   "note": "국가 간 전쟁(interstate)은 두 나라를 선으로, 내전(civil)은 그 나라에 전투 아이콘으로 표시합니다. status: active=교전 중, lull=간헐적 교전, ceasefire=불안한 휴전, armistice=정전(교전 없음, 평화협정 없음)",
   "countries": {
-    "004": {
-      "name": "아프가니스탄",
-      "at": [
-        66,
-        34
-      ]
-    },
     "104": {
       "name": "미얀마",
       "at": [
@@ -82,15 +75,29 @@
     "376": {
       "name": "이스라엘",
       "at": [
-        35.0,
+        35,
         30.7
+      ]
+    },
+    "408": {
+      "name": "북한",
+      "at": [
+        125.9,
+        39.2
+      ]
+    },
+    "410": {
+      "name": "대한민국",
+      "at": [
+        127.9,
+        36.5
       ]
     },
     "422": {
       "name": "레바논",
       "at": [
         35.9,
-        34.0
+        34
       ]
     },
     "466": {
@@ -147,6 +154,13 @@
       "at": [
         29.9,
         -2
+      ]
+    },
+    "682": {
+      "name": "사우디아라비아",
+      "at": [
+        45,
+        24
       ]
     },
     "706": {
@@ -212,18 +226,11 @@
         15.5
       ]
     },
-    "408": {
-      "name": "북한",
+    "004": {
+      "name": "아프가니스탄",
       "at": [
-        125.9,
-        39.2
-      ]
-    },
-    "410": {
-      "name": "대한민국",
-      "at": [
-        127.9,
-        36.5
+        66,
+        34
       ]
     }
   },
@@ -238,8 +245,8 @@
       "name": "러시아-우크라이나 전쟁",
       "since": 2022,
       "status": "active",
-      "summary": "2022년 2월 러시아의 전면 침공으로 시작(크림반도 병합은 2014년). 미국 중재로 12월 말~1월 초 성탄·새해 휴전이 합의됐지만 전쟁 자체는 계속되고 있어요.",
-      "source": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine"
+      "summary": "2022년 2월 러시아의 전면 침공으로 시작(크림반도 병합은 2014년). 12월 24~26일 성탄 휴전은 서로 위반했다고 비난하는 가운데 끝났고, 새해와 정교회 성탄절에도 짧은 휴전이 예정돼 있어요.",
+      "source": "https://aa.com.tr/en/world/russia-ukraine-christmas-ceasefire-expires/4171438"
     },
     {
       "id": "usa-iran",
@@ -251,8 +258,8 @@
       "name": "미국-이란 전쟁",
       "since": 2026,
       "status": "lull",
-      "summary": "2026년 2월 28일 미국·이스라엘의 이란 공습으로 시작. 6월 합의가 무너진 뒤 '얼어붙은 전쟁' 상태로, 미국의 항구 봉쇄와 호르무즈 해협 공격이 이어지고 있어요.",
-      "source": "https://www.aljazeera.com/news/2026/11/18/can-the-us-and-iran-sustain-a-frozen"
+      "summary": "2026년 2월 28일 미국·이스라엘의 이란 공습으로 시작. 지금은 큰 공습 없이 교착 상태지만, 미국의 항구 봉쇄와 호르무즈 해협 주변 유조선 공격이 이어지고 있어요.",
+      "source": "https://aljazeera.com/news/2026/12/18/how-long-can-us-hold-out-in-hormuz-as-iran-pushes-back-against-blockade"
     },
     {
       "id": "israel-iran",
@@ -264,8 +271,8 @@
       "name": "이스라엘-이란 전쟁",
       "since": 2026,
       "status": "lull",
-      "summary": "2026년 2월 미국과 함께 이란을 공습하며 전면전으로 번졌어요. 지금은 대규모 공습은 멈췄지만 긴장이 계속되는 소강 상태예요.",
-      "source": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran"
+      "summary": "2026년 2월 미국과 함께 이란을 공습하며 전면전으로 번졌어요. 지금은 소강 상태지만, 12월 말 이스라엘이 새로운 이란 공격 계획을 준비 중이라는 보도가 나왔어요.",
+      "source": "https://www.timesofisrael.com/eisenkot-briefs-security-cabinet-on-trump-talks-said-to-advance-iran-strike-plans/"
     },
     {
       "id": "israel-lebanon",
@@ -277,8 +284,8 @@
       "name": "이스라엘-레바논(헤즈볼라) 전쟁",
       "since": 2023,
       "status": "lull",
-      "summary": "2023년 10월부터 이어진 이스라엘과 헤즈볼라의 충돌이 2026년 다시 전쟁으로 커졌어요. 합의 틀은 마련됐지만 공습이 계속되고 있어요.",
-      "source": "https://en.wikipedia.org/wiki/2026_Lebanon_war"
+      "summary": "2023년 10월부터 이어진 이스라엘과 헤즈볼라의 충돌이 2026년 다시 전쟁으로 커졌어요. 12월 말에도 레바논 동부와 베이루트 남쪽 등에 이스라엘 공습이 이어지고 있어요.",
+      "source": "https://english.aawsat.com/node/5355986"
     },
     {
       "id": "israel-gaza",
@@ -290,8 +297,8 @@
       "name": "이스라엘-하마스 전쟁(가자)",
       "since": 2023,
       "status": "ceasefire",
-      "summary": "2023년 10월 7일 시작. 2025년 10월부터 휴전 중이지만 산발적 공격이 이어지는 불안한 휴전이에요.",
-      "source": "https://english.aawsat.com/features/5260825-gaza-marks-6-months-ceasefire-may-offer-lessons-iran-war"
+      "summary": "2023년 10월 7일 시작. 2025년 10월부터 휴전 중이지만 이스라엘군의 공격이 계속돼, 가자 보건부는 휴전 뒤에만 1,800명 넘게 숨졌다고 밝혔어요.",
+      "source": "https://english.aawsat.com/node/5356418"
     },
     {
       "id": "afghanistan-pakistan",
@@ -303,8 +310,8 @@
       "name": "아프가니스탄-파키스탄 전쟁",
       "since": 2026,
       "status": "active",
-      "summary": "2026년 2월 말 파키스탄이 탈레반 정부와 '공개 전쟁'을 선언. 12월에도 국경 교전과 공습이 오가고 있어요.",
-      "source": "https://daryo.uz/en/2026/12/09/afghanistan-strikes-pakistani-intelligence-linked-site-in-balochistan-leaving-casualties/"
+      "summary": "2026년 2월 말 파키스탄이 탈레반 정부와 '공개 전쟁'을 선언. 12월 23일에도 파키스탄이 아프간 동부 팍티카주를 공습해 민간인이 숨졌고, 탈레반은 보복을 예고했어요.",
+      "source": "https://www.rferl.org/a/afghanistan-taliban-pakistan-air-strikes-civilians/33926377.html"
     },
     {
       "id": "ethiopia-eritrea",
@@ -329,8 +336,8 @@
       "name": "콩고-르완다 분쟁(M23)",
       "since": 2022,
       "status": "active",
-      "summary": "르완다가 지원하는 반군 M23이 콩고 동부에서 공세를 이어가고 있어요. 평화협정이 있었지만 12월에도 새 전투가 보고됐어요.",
-      "source": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians"
+      "summary": "르완다가 지원하는 것으로 알려진 반군 M23(10월부터 FRN 소속)이 콩고 동부 요충지 우비라로 다시 진격하고 있어요. 콩고는 르완다가 병력을 보냈다고 비난하지만 르완다는 부인해요.",
+      "source": "https://www.aljazeera.com/amp/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira"
     },
     {
       "id": "thailand-cambodia",
@@ -342,8 +349,21 @@
       "name": "태국-캄보디아 국경 분쟁",
       "since": 2025,
       "status": "ceasefire",
-      "summary": "2025년 국경 사원 지역에서 교전이 벌어진 뒤 휴전했지만, 2026년에도 휴전 위반과 국경 충돌이 반복되고 있어요.",
-      "source": "https://www.aljazeera.com/news/2026/1/6/thai-army-says-cambodia-claims-new-border-strike-was-accident-amid-truce"
+      "summary": "2025년 국경 사원 지역에서 교전이 벌어진 뒤 12월 27일 휴전했어요. 1년이 지난 지금도 국경에 군대가 맞서 있고 피란민 약 2만 명이 돌아가지 못하고 있어요.",
+      "source": "https://asianews.network/one-year-after-renewed-cambodia-thailand-fighting-questions-remain-over-ceasefire/"
+    },
+    {
+      "id": "saudi-yemen",
+      "type": "interstate",
+      "sides": [
+        "682",
+        "887"
+      ],
+      "name": "사우디-예멘(후티) 전쟁",
+      "since": 2015,
+      "status": "active",
+      "summary": "2015년 사우디 주도 연합군이 후티 반군에 맞서 개입하며 시작. 2022년 휴전이 2026년 7월 깨졌고, 12월엔 후티의 리야드 공격과 사우디 측의 예멘 공습이 오가고 있어요.",
+      "source": "https://www.geo.tv/latest/695767-houthis-say-saudi-strikes-kill-10-in-sanaa-as-yemen-conflict-escalates"
     },
     {
       "id": "sudan",
@@ -362,8 +382,8 @@
       "name": "미얀마 내전",
       "since": 2021,
       "status": "active",
-      "summary": "2021년 군부 쿠데타 이후 군부와 민주 진영·소수민족 무장단체 사이의 내전이 계속되고 있어요.",
-      "source": "https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts"
+      "summary": "2021년 군부 쿠데타 이후 군부와 민주 진영·소수민족 무장단체의 내전이 계속되고 있어요. 12월 군부가 36시간 성탄 휴전을 선언했지만 여러 지역에서 공습과 전투가 이어졌어요.",
+      "source": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue"
     },
     {
       "id": "yemen",
@@ -372,8 +392,8 @@
       "name": "예멘 내전",
       "since": 2014,
       "status": "active",
-      "summary": "후티 반군과 정부 측의 내전. 2026년 후티가 아덴 방향으로 진격하며 다시 격화됐어요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "후티 반군과 정부 측의 내전. 2022년 휴전이 2026년 7월 무너진 뒤 다시 전면전으로 번졌고, 12월엔 타이즈 전투로 피란민이 크게 늘었어요.",
+      "source": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port"
     },
     {
       "id": "ethiopia",
@@ -382,8 +402,8 @@
       "name": "에티오피아 내전(티그라이·암하라)",
       "since": 2023,
       "status": "active",
-      "summary": "암하라 지역 파노 민병대와의 전투에 이어 2026년 티그라이 전쟁이 재발했어요. 정부군이 10월 메켈레를 다시 장악했어요.",
-      "source": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-1-2026"
+      "summary": "암하라 지역 파노 민병대와의 전투에 이어 2026년 티그라이 전쟁이 재발했어요. 12월에도 정부군이 두 지역에서 매복 공격과 기지 습격을 받고 있어요.",
+      "source": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-22-2026"
     },
     {
       "id": "drc",
@@ -392,8 +412,8 @@
       "name": "콩고 동부 내전",
       "since": 2022,
       "status": "active",
-      "summary": "M23(AFC)과 ADF 등 여러 무장단체와 정부군의 전투가 계속되고 있어요.",
-      "source": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"
+      "summary": "M23이 속한 반군 연합 FRN, ADF 등 여러 무장단체와 정부군의 전투가 계속되고 있어요. 12월엔 남키부주 루지지 평원에서 격전이 벌어졌어요.",
+      "source": "https://lalibre.be/dernieres-depeches/2026/12/22/violences-dans-lest-de-la-rdc-combats-intenses-entre-larmee-congolaise-et-lex-m23-U4WWUHHTUJBQLLOBQZWGWVCMPI"
     },
     {
       "id": "south-sudan",
@@ -402,8 +422,8 @@
       "name": "남수단 내전",
       "since": 2025,
       "status": "active",
-      "summary": "2018년 평화협정이 흔들리며 정부군과 반대파의 무력 충돌이 다시 커졌어요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "2018년 평화협정이 흔들리며 정부군과 반대파의 충돌이 다시 커졌어요. 12월엔 종글레이주에서 가축 약탈을 둘러싼 충돌로 115명이 숨졌고, 첫 선거는 2027년 2월로 미뤄졌어요.",
+      "source": "https://english.ahram.org.eg/News/586599.aspx"
     },
     {
       "id": "somalia",
@@ -412,8 +432,8 @@
       "name": "소말리아 내전(알샤바브)",
       "since": 2006,
       "status": "active",
-      "summary": "이슬람 무장단체 알샤바브와 정부군·아프리카연합군의 전투가 계속되고 있어요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "이슬람 무장단체 알샤바브와 정부군·아프리카연합군의 전쟁. 최근엔 남서부 도시 바이도아를 둘러싸고 정부군과 지역 무장세력의 전투까지 겹쳤어요.",
+      "source": "https://aa.com.tr/en/africa/un-flags-possible-cooperation-between-al-shabaab-local-militias-in-somalia/4169033"
     },
     {
       "id": "mali",
@@ -452,8 +472,8 @@
       "name": "나이지리아 무장 분쟁",
       "since": 2009,
       "status": "active",
-      "summary": "보코하람 등 무장단체와 무장 강도단, 지역 간 충돌이 겹쳐 있어요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "보코하람 등 무장단체와 무장 강도단, 지역 간 충돌이 겹쳐 있어요. 12월에도 북서부 잠파라주에서 무장 강도단의 공격으로 주민 25명 이상이 숨졌어요.",
+      "source": "https://tribune.com.pk/story/2647154/bandits-kill-25-in-nigeria"
     },
     {
       "id": "mozambique",
@@ -462,8 +482,8 @@
       "name": "모잠비크 카보델가두 반란",
       "since": 2017,
       "status": "active",
-      "summary": "북부 카보델가두주에서 IS 계열 무장단체의 공격이 다시 늘고 있어요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "북부 카보델가두주에서 IS 계열 무장단체의 공격이 다시 늘고 있어요. 11월 말~12월 초 공격으로 5만 명 넘게 피란했어요.",
+      "source": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/"
     },
     {
       "id": "car",
@@ -482,8 +502,8 @@
       "name": "시리아 분쟁",
       "since": 2011,
       "status": "lull",
-      "summary": "2024년 아사드 정권 붕괴 뒤에도 북동부·남부를 둘러싼 충돌이 남아 있어요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "2024년 아사드 정권 붕괴 뒤에도 충돌이 남아 있어요. 12월엔 남부 수와이다에서 정부 보안군과 드루즈계 무장세력의 교전이 다시 벌어졌어요.",
+      "source": "https://english.enabbaladi.net/archives/2026/12/suwayda-clashes-resume-as-security-forces-and-national-guard-trade-blame/"
     },
     {
       "id": "haiti",
@@ -492,8 +512,8 @@
       "name": "아이티 갱단 전쟁",
       "since": 2021,
       "status": "active",
-      "summary": "무장 갱단이 수도 대부분을 장악했고, 정부·국제 경찰과의 전투가 계속되고 있어요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "무장 갱단이 수도권의 80% 이상을 장악했어요. 12월엔 엘살바도르군 등 국제 병력과 아이티 경찰이 주요 시설을 되찾으며 반격하고 있어요.",
+      "source": "https://www.aljazeera.com/news/2026/12/4/salvadoran-troops-in-haiti-seize-critical-infrastructure-from-gangs"
     },
     {
       "id": "mexico",
@@ -512,8 +532,8 @@
       "name": "콜롬비아 무장 분쟁",
       "since": 1964,
       "status": "active",
-      "summary": "반군·마약 조직 등 여러 무장단체와 정부의 60년 넘은 분쟁이에요.",
-      "source": "https://conflicttoday.com/current-conflicts"
+      "summary": "반군·마약 조직 등 여러 무장단체와 정부의 60년 넘은 분쟁이에요. 12월 13일엔 반군 ELN의 드론 공격으로 군인 6명이 숨지는 등 최근 폭력이 크게 늘었어요.",
+      "source": "https://www.hurriyetdailynews.com/six-soldiers-killed-in-drone-attack-in-colombia-230539"
     },
     {
       "id": "korea",
