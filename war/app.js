@@ -3,8 +3,10 @@
     active: { text: "🔥 교전 중", cls: "" },
     lull: { text: "⏸️ 간헐적 교전", cls: "calm" },
     ceasefire: { text: "🕊️ 불안한 휴전", cls: "calm" },
+    armistice: { text: "🤝 정전 중 · 교전 없음", cls: "frozen" },
   };
   const isCalm = (w) => w.status !== "active";
+  const calmCls = (w) => (w.status === "active" ? "" : w.status === "armistice" ? " frozen" : " calm");
 
   const [world, data] = await Promise.all([
     fetch("vendor/countries-110m.json").then((r) => r.json()),
@@ -20,7 +22,7 @@
   const nuke = data.nuclear || { states: [] };
   const nukeOf = Object.fromEntries(nuke.states.map((n) => [n.id, n]));
 
-  document.getElementById("count").textContent = wars.length;
+  document.getElementById("count").textContent = wars.filter((w) => w.status !== "armistice").length;
   document.getElementById("updated").textContent = `${data.updatedAt.replace(/-/g, ".")} 업데이트`;
 
   // 나라별 상태: 하나라도 교전 중이면 war, 아니면 calm
@@ -29,7 +31,8 @@
     const ids = w.type === "interstate" ? w.sides : [w.country];
     for (const id of ids) {
       if (!isCalm(w)) countryState[id] = "war";
-      else if (!countryState[id]) countryState[id] = "calm";
+      else if (w.status === "armistice") countryState[id] = countryState[id] || "frozen";
+      else if (!countryState[id] || countryState[id] === "frozen") countryState[id] = "calm";
     }
   }
   const warsOf = (id) => wars.filter((w) => (w.type === "interstate" ? w.sides.includes(id) : w.country === id));
@@ -140,7 +143,7 @@
     // 1) 국가 간 전쟁: 곡선 + 연도 배지 (배지가 겹치면 숨기고, 확대하면 나타남)
     const geoms = inter.map((w, i) => ({ w, g: arcGeom(w, i) }));
     for (const { w, g } of geoms) {
-      const calm = isCalm(w) ? " calm" : "";
+      const calm = calmCls(w);
       gArcs.append("path").attr("class", "arc-bg").attr("d", g.d);
       gArcs.append("path").attr("class", "arc" + calm).attr("d", g.d);
       gArcs.append("path").attr("class", "arc-hit").attr("d", g.d).on("click", () => showCard(w));
@@ -152,7 +155,7 @@
     // 2) 내전: 폭발 아이콘
     civil.forEach((w) => {
       const p = P(w.country);
-      const calm = isCalm(w) ? " calm" : "";
+      const calm = calmCls(w);
       const g = gBooms.append("g").attr("class", "boom" + calm).attr("transform", `translate(${p[0]},${p[1]})`).on("click", () => showCard(w));
       g.append("circle").attr("class", "ring").attr("r", 14);
       g.append("text").attr("class", "ico").attr("text-anchor", "middle").attr("dominant-baseline", "central").text("💥");
@@ -201,9 +204,9 @@
     };
 
     // 4) 연도 배지: 선 가운데, 겹치면 선 바깥쪽으로 밀어 보고 그래도 안 되면 숨김(확대하면 나타남)
-    const order = geoms.slice().sort((a, b) => isCalm(a.w) - isCalm(b.w) || a.w.since - b.w.since);
+    const order = geoms.slice().sort((a, b) => (a.w.status === "armistice") - (b.w.status === "armistice") || isCalm(a.w) - isCalm(b.w) || a.w.since - b.w.since);
     for (const { w, g } of order) {
-      const calm = isCalm(w) ? " calm" : "";
+      const calm = calmCls(w);
       const b = pill(gBadges, "", "badge" + calm, -9999, -9999, { parts: [["⚔️ ", ""], [yearsText(w.since), "yr"]], h: 24 });
       let ok = false;
       const tx = -g.n[1], ty = g.n[0]; // 선 방향
@@ -271,7 +274,7 @@
     `<h3>${title} (${arr.length})</h3>` +
     arr
       .slice()
-      .sort((a, b) => (isCalm(a) - isCalm(b)) || a.since - b.since)
+      .sort((a, b) => ((a.status === "armistice") - (b.status === "armistice")) || (isCalm(a) - isCalm(b)) || a.since - b.since)
       .map((w) => `<button class="item" data-id="${w.id}"><span class="em">${w.type === "interstate" ? "⚔️" : "💥"}</span><span class="t">${w.name}<small>${(STATUS[w.status] || STATUS.active).text} · ${yearsText(w.since)}</small></span></button>`)
       .join("");
   const nukeSec = nuke.states.length

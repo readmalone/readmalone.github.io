@@ -48,6 +48,11 @@ button { font-family: inherit; cursor: pointer; }
 .country { fill: var(--land); stroke: var(--land-edge); stroke-width: .7; stroke-linejoin: round; }
 .country.war { fill: var(--war); stroke: var(--war-edge); stroke-width: 1; cursor: pointer; }
 .country.calm { fill: var(--calm); stroke: #d99a45; stroke-width: 1; cursor: pointer; }
+.country.frozen { fill: #c9d3f2; stroke: #7d8cc4; stroke-width: 1; cursor: pointer; }
+.arc.frozen { stroke: #6f7fc0; stroke-dasharray: 2 6; animation: none; }
+.badge.frozen .yr { fill: #5a69aa; }
+.chip.frozen { background: #e3e8fb; color: #4a5896; }
+.lg-line.frozen { border-top: 4px dotted #6f7fc0; }
 .land-shadow { fill: var(--shadow); }
 .graticule { fill: none; stroke: rgba(255,255,255,.25); stroke-width: .6; }
 
